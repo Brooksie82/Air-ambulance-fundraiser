@@ -1,6 +1,6 @@
 // Fundraising amount raised (update manually as donations come in)
 // Update this value to reflect the current amount raised on JustGiving
-const amountRaised = 628;  // Update this value (e.g., 125 for £125 raised)
+const amountRaised = 663;  // Update this value (e.g., 125 for £125 raised)
 const fundraisingTarget = 250;  // Target amount in pounds
 
 // Run times for completed months (format: "mm:ss")
@@ -17,7 +17,7 @@ const runTimes = {
     8: "36:06",  // September
     9: "39:23",  // October
     10: "38:22", // November
-    11: null  // December
+    11: "33:17"  // December
 };
 
 // Result links for completed months
@@ -35,7 +35,7 @@ const resultLinks = {
     8: 'https://www.parkrun.org.uk/chippenham/results/570/',  // September
     9: "https://www.parkrun.org.uk/quakerswalk/results/152/",  // October
     10: "https://www.parkrun.org.uk/lydiard/results/757/", // November
-    11: null  // December
+    11: "https://www.parkrun.org.uk/salisbury/results/522/"  // December
 };
 
 // Mobile Menu Toggle
